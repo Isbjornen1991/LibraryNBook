@@ -49,4 +49,10 @@ public class Book
             ? $"{Title} av {Author} – utlånt"
             : $"{Title} av {Author} – ledig";
 
+    public string GetAuthor => $"{Author}";
+
+    public string GetTitle => $"{Title}";
+
+
+
 }

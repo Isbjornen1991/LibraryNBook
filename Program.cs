@@ -42,12 +42,20 @@
             //Trying to loan the book again
             Registry.Lend(3);
 
+            //Trying to remove a loaned book from the registry
+            Registry.RemoveBook(3);
+
             //Returning the book
             Registry.ReturnBook(3);
 
             //Checking the Library again for the status:
             Console.WriteLine(Registry.GetBooksAsText());
 
+            //Removing the book from the library, now that it has been returned
+            Registry.RemoveBook(3);
+
+            //Checking the Library again for the status:
+            Console.WriteLine(Registry.GetBooksAsText());
         }
     }
 }

@@ -64,4 +64,24 @@ public class LoanRegistry
         return book.BookReturn();
     }
 
+    //Fjerning av book fra registeret
+    public bool RemoveBook(int number)
+    {
+        if (number < 1 || number > _books.Count)
+        {
+            return false;
+        }
+
+        Book book = _books[number - 1];
+
+        if (book.IsLoaned)
+        {
+            Console.WriteLine("Books that are loaned out currently, cannot be deleted from the registry.");
+            return false;
+        }
+
+        _books.Remove(book);
+        Console.WriteLine($"{book.GetTitle} by {book.GetAuthor} has been removed from the registry.");
+        return true;
+    }
 }
