@@ -6,7 +6,8 @@ public class LoanRegistry
 {
     //Lager en privat readonly liste av typen Book, som heter _books, fra new List<Book>
     private readonly List<Book> _books = new List<Book>();
-    //Forenkling av syntax, så man slipper å skrive_books.Count hele tiden.
+    //Forenkling av syntax, så man slipper å skrive_books.Count hele tiden. Er en metode, ikke en property
+    //Viser hvor mange bøker, som finnes i lista, som et tall.
     public int Count => _books.Count;
 
     //Method for å legge til bøker inn i lista vi lagde litt lenger opp
@@ -31,7 +32,6 @@ public class LoanRegistry
         {
             result.AppendLine(book.AsText);
         }
-
 
         Console.WriteLine("These books exist and have the following status:");
         Console.WriteLine();
