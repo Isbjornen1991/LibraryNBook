@@ -51,8 +51,14 @@ public class Book
 
     public string GetAuthor => $"{Author}";
 
+
     public string GetTitle => $"{Title}";
 
+    ////Alt approach
+    //public string SayTitle()
+    //{
+    //    return Title;
+    //}
 
 
 }
